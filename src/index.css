@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+th,
+td {
+  border: 1px solid green;
+  text-align: left;
+  padding: 0.3rem 2rem;
+  width: 18rem;
+}
+
+th:hover {
+  background-color: #eee;
+  cursor: pointer;
+  user-select: none;
+}
